@@ -1,1 +1,3 @@
-# flutter-messenger
+Fully functional messenger. Users can send messages to each other. Authentication = Register, Login, Logout. If an incorrect password was entered, the message "Passwords don't match!" appears in the confirmation field. Light and Dark Modes Settings. Firebase Database (Full-featured registration via email, sending messages via a messenger). Automatic downward scrolling when the screen overflows with messages. All pages, components and texts are fully adaptive across all screen widths, screen heights, device orientations, and display scales.
+
+See on: https://antonkuznecov0911-ui.github.io/flutter-messenger/
